@@ -1,21 +1,15 @@
-# OctoAcme Project Management Docs
+# Scale institutional knowledge using Copilot Spaces
 
-These documents describe OctoAcme's end-to-end project management approach for delivering customer-focused features, services, and integrations. Projects begin with initiation, where the team validates the business need, defines measurable outcomes, identifies stakeholders, confirms resources and risks, and makes a go/no-go decision. Approved work moves into planning, where delivery teams prioritize and estimate shippable increments, establish acceptance criteria and a Definition of Done, assign owners, and map dependencies, milestones, and the release plan.
+<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-During execution, teams use a project board to track work from backlog to done and follow a consistent pull request workflow with issue links, acceptance criteria, automated checks, focused changes, and peer approval. Project Managers coordinate schedules, risks, dependencies, and stakeholder communications, while Product Managers prioritize the backlog and measure outcomes. Developers build and test solutions, QA validates quality and acceptance, and stakeholders provide input and approvals. Regular standups, weekly delivery syncs, demos, and escalations keep progress visible and blockers moving toward resolution.
+Hey nileshjpore-jpg!
 
-Quality and release readiness are built into the workflow. Teams apply unit, integration, and critical-flow smoke testing, run CI linting and security scans, and perform manual QA where needed. Releasing requires completed acceptance criteria, passing checks, release notes, rollback or mitigation plans, staged and production verification, and stakeholder announcements. After a sprint, release, milestone, or incident, retrospectives capture lessons and convert them into owned, time-bound improvement actions that feed back into the project backlog.
+Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
-The approach emphasizes clear ownership, customer value, iterative delivery, data-informed decisions, psychological safety, and transparent communication.
+Remember, it's self-paced so feel free to take a break! ☕️
 
-## Process documents
+[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/nileshjpore-jpg/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
 
-- [Project Management Overview](docs/octoacme-project-management-overview.md)
-- [Project Initiation](docs/octoacme-project-initiation.md)
-- [Project Planning](docs/octoacme-project-planning.md)
-- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
-- [Risk Management and Communication](docs/octoacme-risks-and-communication.md)
-- [Release and Deployment](docs/octoacme-release-and-deployment.md)
-- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
-- [Roles and Personas](docs/octoacme-roles-and-personas.md)
+---
 
+&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
